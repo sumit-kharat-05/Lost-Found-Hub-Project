@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lost And Found Hub | Home</title>
+    <link href="../HTML-TAILWIND/src/output.css" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <div class="flex">
+
+<nav class="bg-white h-20 w-full px-6 flex items-center shadow-md">
+
+  <!-- Logo -->
+  <img
+    class="h-14 w-14 rounded-xl object-cover shrink-0"
+    src="./Assets/Logo Image 2.png"
+    alt="Lost and Found Hub Logo"
+  />
+
+  <!-- Website Name -->
+  <h2 class="font-['Poppins'] font-bold text-2xl ml-3 text-blue-950 whitespace-nowrap">
+    Lost & Found Hub
+  </h2>
+
+  <!-- Navigation Links -->
+  <div class="flex items-center ml-auto gap-8">
+
+    <a
+  class="font-['Inter'] font-semibold text-base text-blue-700
+         border-b-2 border-blue-700 pb-2"
+  href="index.html">
+  Home
+</a>
+
+    <a class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition" href="LostItem.html">Lost Item</a>
+
+    <a class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition" href="FoundItem.html">Found Item</a>
+
+    <a class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition" href="ReportItem.html">Report Item</a>
+
+    <a class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition" href="Contact.html">Contact</a>
+
+  </div>
+
+  <!-- Advanced Icons -->
+  <div class="flex items-center gap-3 ml-7">
+
+    <!-- Theme Icon -->
+    <button
+      class="p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition "
+      title="Change Theme"
+      aria-label="Change Theme">
+
+      <i data-lucide="sun-moon" class="w-6 h-6"></i>
+    </button>
+
+    <!-- Notification Icon -->
+    <button
+      class="relative p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
+      title="Notifications"
+      aria-label="Notifications">
+
+      <i data-lucide="bell-ring" class="w-6 h-6"></i>
+
+      <span class="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full ring-2 ring-white"></span>
+    </button>
+
+    <!-- Profile Icon -->
+    <button
+      class="p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
+      title="Profile"
+      aria-label="Profile">
+
+      <i data-lucide="circle-user-round" class="w-6 h-6"></i>
+    </button>
+
+  </div>
+
+  <!-- Authentication Buttons -->
+  <div class="flex items-center gap-3 ml-5">
+
+    <button class="font-['Inter'] font-semibold text-white bg-green-600 hover:bg-green-700 rounded-xl px-5 py-2.5 shadow-md transition active:scale-95">
+      Sign In
+    </button>
+
+    <button class="font-['Inter'] text-white font-semibold bg-red-500 border hover:bg-red-600 rounded-xl px-5 py-2.5 transition active:scale-95">
+      Sign Up
+    </button>
+
+  </div>
+
+</nav>
+</div>
+<div class="bg-blue-700 mt-[44%] h-24">
+<footer class="flex items-center justify-center">
+    <h4 class="mt-10 font-semibold">© 2026 Lost & Found Hub. All Rights Reserved.</h4>
+</footer>
+</div>
+    <script>
+  lucide.createIcons();
+</script>
+  </body>
+</html>
