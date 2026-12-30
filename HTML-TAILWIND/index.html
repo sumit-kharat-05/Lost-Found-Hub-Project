@@ -14,100 +14,146 @@
       rel="stylesheet"
     />
     <script src="https://unpkg.com/lucide@latest"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+
   </head>
   <body>
-    <div class="flex">
+    <div class="flex h-20 w-screen ">
+      <nav class="bg-white h-20 w-screen px-6 flex items-center shadow-md">
+        <!-- Logo -->
+        <img
+          class="h-14 w-14 rounded-xl object-cover shrink-0"
+          src="./Assets/Logo Image 2.png"
+          alt="Lost and Found Hub Logo"
+        />
 
-<nav class="bg-white h-20 w-full px-6 flex items-center shadow-md">
+        <!-- Website Name -->
+        <h2
+          class="font-['Poppins'] font-bold text-2xl ml-3 text-blue-950 whitespace-nowrap"
+        >
+          Lost & Found Hub
+        </h2>
 
-  <!-- Logo -->
-  <img
-    class="h-14 w-14 rounded-xl object-cover shrink-0"
-    src="./Assets/Logo Image 2.png"
-    alt="Lost and Found Hub Logo"
-  />
+        <!-- Navigation Links -->
+        <div class="flex items-center ml-auto gap-8">
+          <a
+            class="font-['Inter'] font-semibold text-base text-blue-700"
+            href="index.html"
+          >
+            Home
+          </a>
 
-  <!-- Website Name -->
-  <h2 class="font-['Poppins'] font-bold text-2xl ml-3 text-blue-950 whitespace-nowrap">
-    Lost & Found Hub
-  </h2>
+          <a
+            class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition"
+            href="LostItem.html"
+            >Lost Item</a
+          >
 
-  <!-- Navigation Links -->
-  <div class="flex items-center ml-auto gap-8">
+          <a
+            class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition"
+            href="FoundItem.html"
+            >Found Item</a
+          >
 
-    <a
-  class="font-['Inter'] font-semibold text-base text-blue-700
-         border-b-2 border-blue-700 pb-2"
-  href="index.html">
-  Home
-</a>
+          <a
+            class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition"
+            href="ReportItem.html"
+            >Report Item</a
+          >
 
-    <a class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition" href="LostItem.html">Lost Item</a>
+          <a
+            class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition"
+            href="Contact.html"
+            >Contact</a
+          >
+        </div>
 
-    <a class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition" href="FoundItem.html">Found Item</a>
+        <!-- Advanced Icons -->
+        <div class="flex items-center gap-3 ml-7">
+          <!-- Theme Icon -->
+          <button
+            class="p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
+            title="Change Theme"
+            aria-label="Change Theme"
+          >
+            <i data-lucide="sun-moon" class="w-6 h-6"></i>
+          </button>
 
-    <a class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition" href="ReportItem.html">Report Item</a>
+          <!-- Notification Icon -->
+          <button
+            class="relative p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
+            title="Notifications"
+            aria-label="Notifications"
+          >
+            <i data-lucide="bell-ring" class="w-6 h-6"></i>
 
-    <a class="font-['Inter'] font-semibold text-base text-slate-700 hover:text-blue-700 transition" href="Contact.html">Contact</a>
+            <span
+              class="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full ring-2 ring-white"
+            ></span>
+          </button>
 
-  </div>
+          <!-- Profile Icon -->
+          <button
+            class="p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
+            title="Profile"
+            aria-label="Profile"
+          >
+            <i data-lucide="circle-user-round" class="w-6 h-6"></i>
+          </button>
+        </div>
 
-  <!-- Advanced Icons -->
-  <div class="flex items-center gap-3 ml-7">
+        <!-- Authentication Buttons -->
+        <div class="flex items-center gap-3 ml-5">
+          <button
+            class="font-['Inter'] font-semibold text-white bg-green-600 hover:bg-green-700 rounded-xl px-5 py-2.5 shadow-md transition active:scale-95"
+          >
+            Sign In
+          </button>
 
-    <!-- Theme Icon -->
-    <button
-      class="p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition "
-      title="Change Theme"
-      aria-label="Change Theme">
+          <button
+            class="font-['Inter'] text-white font-semibold bg-red-500 border hover:bg-red-600 rounded-xl px-5 py-2.5 transition active:scale-95"
+          >
+            Sign Up
+          </button>
+        </div>
+      </nav>
+    </div>
+    <!-- Header Section -->
+    <header class="shadow-[0_0_15px_4px_rgba(0,0,0,0.2)] h-[400px] w-[98%] mt-2 ml-3 rounded">
+      <div class="p-2 m-2 w-1/3">
+        
+        <h2 class="inline-block border border-blue-500 px-3 py-1 rounded-full text-blue-800 font-bold bg-blue-200 uppercase">
+          <i class="fa-solid fa-graduation-cap mr-1"></i>Your Campus Recovery Platform
+        </h2>
+     <div class="mt-4">
+         <h1 class="text-5xl font-bold">Lost Something ?</h1>
+        <h1 class="text-5xl font-bold text-blue-800">Let's Find It !</h1>
+     </div>
+     <div class="mt-5">
+      <h3 class="text-xl font-semibold">A Simple And Trusted Platform To Report Lost Belongings And Reconnect Found Items With Their RightFull Owneres</h3>
+     </div>
+     <div class="mt-4 flex gap-5">
+      <button class="w-44 active:scale-95 border p-2 rounded-2xl bg-blue-600 text-white font-semibold"><i class="fa-solid fa-magnifying-glass pr-5"></i>Find Lost items<i class="pl-2 fa-solid fa-arrow-right"></i><br>
+        <button class="w-44 active:scale-95 border p-2 rounded-2xl bg-blue-50 text-blue-800 font-semibold"><i class="pr-6 fa-solid fa-pencil"></i>Report item</button>
+</button>
+     </div>
+      </div>
+    </header>
 
-      <i data-lucide="sun-moon" class="w-6 h-6"></i>
-    </button>
+    <!-- Main Section -->
+    <main></main>
 
-    <!-- Notification Icon -->
-    <button
-      class="relative p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
-      title="Notifications"
-      aria-label="Notifications">
+    <!-- Footer Section -->
 
-      <i data-lucide="bell-ring" class="w-6 h-6"></i>
-
-      <span class="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full ring-2 ring-white"></span>
-    </button>
-
-    <!-- Profile Icon -->
-    <button
-      class="p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
-      title="Profile"
-      aria-label="Profile">
-
-      <i data-lucide="circle-user-round" class="w-6 h-6"></i>
-    </button>
-
-  </div>
-
-  <!-- Authentication Buttons -->
-  <div class="flex items-center gap-3 ml-5">
-
-    <button class="font-['Inter'] font-semibold text-white bg-green-600 hover:bg-green-700 rounded-xl px-5 py-2.5 shadow-md transition active:scale-95">
-      Sign In
-    </button>
-
-    <button class="font-['Inter'] text-white font-semibold bg-red-500 border hover:bg-red-600 rounded-xl px-5 py-2.5 transition active:scale-95">
-      Sign Up
-    </button>
-
-  </div>
-
-</nav>
-</div>
-<div class="bg-blue-700 mt-[44%] h-24">
-<footer class="flex items-center justify-center">
-    <h4 class="mt-10 font-semibold">© 2026 Lost & Found Hub. All Rights Reserved.</h4>
-</footer>
-</div>
+    <div class="bg-blue-700 mt-[44%] h-24">
+      <footer class="flex items-center justify-center">
+        <h4 class="mt-10 font-semibold">
+          © 2026 Lost & Found Hub. All Rights Reserved.
+        </h4>
+      </footer>
+    </div>
     <script>
-  lucide.createIcons();
-</script>
+      lucide.createIcons();
+    </script>
   </body>
 </html>
